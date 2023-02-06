@@ -8,3 +8,4 @@ Esto es texto norma... *pero esto está en cursiva*
 **NEGRITA**
 
 Ejemplo de imagen:
+![](https://github.com/claudio07madrid/LTAW-Practicas/blob/main/P0/wiki/URJC-S%C3%ADmbolo.png?raw=true)
