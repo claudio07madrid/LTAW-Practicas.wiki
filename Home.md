@@ -6,3 +6,5 @@ Este es un ejemplo de texto....
 **Texto en negrita**
 Esto es texto norma... *pero esto está en cursiva*
 **NEGRITA**
+
+Ejemplo de imagen:
