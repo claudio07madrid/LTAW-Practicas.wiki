@@ -7,5 +7,37 @@ Descripción técnica del equipo que estás usando para la realización de las p
 Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
--------------------------------------------------------------------------------------------------------------------------------------------
-![]()
+
+![](https://github.com/claudio07madrid/LTAW-Practicas/blob/main/P0/wiki/Portadaltaweeditada.png?raw=true)
+
+
+# **CURRÍCULUM VITAE**
+
+* **Nombre:** Claudiu Ionut Nica
+* **Dirección:** Calle de la Paz 37, Navalcarnero
+* **Teléfono:** 666777666
+* **Email:** claudioCR7notevayas@realmadrid.com
+
+### Formación académica
+* Bachillerato de CCSS en IES Diego Montero Garrido Juez
+* Curso de rumano en academia QDDF 2017 - 2018
+* Grado de Ingeniería en Sistemas Audiovisuales y Multimedia 2018 - Actualidad
+
+### Experiencia profesional
+* Camarero en restaurante **DROGON** 2018 - 2019
+* Ayudante de obra para empresa de parquets **PELOS** 2019 - 2020 
+* Teleoperador en empresa **CHARLAZAS** 2020 - 2021
+* Comercial marca VIETA, con **BEONIT** 2021 - 2022
+
+### Otros datos de interés
+* He realizado un Erasmus a Lituania de 7 días
+* Sin carnet de conducir
+* [Instagram](https://www.instagram.com/claudio_21_02/)
+
+### Idiomas
+* Rumano: B2
+* Español: Nativo
+* Lituano: A1
+
+
+
