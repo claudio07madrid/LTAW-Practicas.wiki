@@ -10,11 +10,11 @@ Licencia: Para indicar las condiciones de uso del material incluido en la docume
 
 ![](https://github.com/claudio07madrid/LTAW-Practicas/blob/main/P0/wiki/Portadaltaweeditada.png?raw=true)
 
-*[Currículum Vitae](https://github.com/claudio07madrid/LTAW-Practicas/wiki#curr%C3%ADculum-vitae)
+* [Currículum Vitae](https://github.com/claudio07madrid/LTAW-Practicas/wiki#curr%C3%ADculum-vitae)
 
-*[Especificaciones Técnicas]()
+* [Especificaciones Técnicas]()
 
-*[Licencia]()
+* [Licencia]()
 
 
 # **CURRÍCULUM VITAE**
