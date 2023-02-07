@@ -42,6 +42,7 @@ Licencia: Para indicar las condiciones de uso del material incluido en la docume
 * Lituano: A1
 
 ### Licencia
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
 
 
