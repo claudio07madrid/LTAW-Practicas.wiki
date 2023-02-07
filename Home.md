@@ -34,7 +34,7 @@ Licencia: Para indicar las condiciones de uso del material incluido en la docume
 * He realizado un Erasmus a Lituania de 7 días
 * Sin carnet de conducir
 * [Instagram](https://www.instagram.com/claudio_21_02/)
-* [Linkedin](https://www.linkedin.com/feed/?trk=homepage-basic_signin-form_submit)
+* [Linkedin](https://www.linkedin.com/in/ionut-claudiu-nica-b823b9153/)
 
 ### Idiomas
 * Rumano: B2
