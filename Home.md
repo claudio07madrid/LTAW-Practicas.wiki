@@ -14,6 +14,7 @@ Licencia: Para indicar las condiciones de uso del material incluido en la docume
 # **CURRÍCULUM VITAE**
 
 * **Nombre:** Claudiu Ionut Nica
+* **Fecha de nacimiento:** 30/02/1985
 * **Dirección:** Calle de la Paz 37, Navalcarnero
 * **Teléfono:** 666777666
 * **Email:** claudioCR7notevayas@realmadrid.com
