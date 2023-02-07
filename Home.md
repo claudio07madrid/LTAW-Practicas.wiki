@@ -26,7 +26,7 @@ Licencia: Para indicar las condiciones de uso del material incluido en la docume
 
 ### Experiencia profesional
 * Camarero en restaurante **DROGON** 2018 - 2019
-* Ayudante de obra para empresa de parquets **PELOS** 2019 - 2020 
+* Encargado de la ferreteria **PELOS** 2019 - 2020 
 * Teleoperador en empresa **CHARLAZAS** 2020 - 2021
 * Comercial marca VIETA, con **BEONIT** 2021 - 2022
 
