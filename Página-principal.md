@@ -37,8 +37,11 @@
 
 # Especificaciones técnicas
 
-|-------------------------------------------------------------------------------|
-|**MODELO**
+|    Fabricante     | Col 1 | Col 2| Col 3| Col4 |
+|-------------------|-------|------|------|------|
+|  HP PAVILION      |   1   |   2  |   3  |  4   |
+|  Laptop 15-ck0xx  |   2   |   4  |   6  |  8   |
+|                   |   3   |   6  |   9  |  12  |
 # Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
