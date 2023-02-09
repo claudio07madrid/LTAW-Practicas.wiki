@@ -37,11 +37,13 @@
 
 # Especificaciones técnicas
 
-|   **FABRICANTE**  | **PROCESADOR** | Col 2| Col 3| Col4 |
-|-------------------|-------|------|------|------|
-|    HP PAVILION    |   1   |   2  |   3  |  4   |
-|    **MODELO**     |   2   |   4  |   6  |  8   |
-|  Laptop 15-ck0xx  |   3   |   6  |   9  |  12  |
+|   **FABRICANTE**  |   **PROCESADOR**   | **RAM**  |**SISTEMA OPERATIVO**|
+|-------------------|--------------------|----------|---------------------|
+|    HP PAVILION    | Intel(R) Core(TM)  |          |   Windows 11 Home   |
+|    **MODELO**     |     i5-8250U       |  12 GB   |       64 bits       |
+|  Laptop 15-ck0xx  |   CPU @ 1.60GHz    |          |                     |
+
+
 # Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
