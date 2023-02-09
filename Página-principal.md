@@ -2,7 +2,7 @@
 
 * [Currículum Vitae](https://github.com/claudio07madrid/LTAW-Practicas/wiki/P%C3%A1gina-principal#curr%C3%ADculum-vitae)
 * [Especificaciones Técnicas](https://github.com/claudio07madrid/LTAW-Practicas/wiki/P%C3%A1gina-principal#especificaciones-t%C3%A9cnicas)
-* [Licencia](https://github.com/claudio07madrid/LTAW-Practicas/wiki#licencia)
+* [Licencia](https://github.com/claudio07madrid/LTAW-Practicas/wiki/P%C3%A1gina-principal#licencia)
 
 
 # **CURRÍCULUM VITAE**
