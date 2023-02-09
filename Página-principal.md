@@ -37,7 +37,7 @@
 
 # Especificaciones técnicas
 
-|   **FABRICANTE**  | Col 1 | Col 2| Col 3| Col4 |
+|   **FABRICANTE**  | **PROCESADOR** | Col 2| Col 3| Col4 |
 |-------------------|-------|------|------|------|
 |    HP PAVILION    |   1   |   2  |   3  |  4   |
 |    **MODELO**     |   2   |   4  |   6  |  8   |
