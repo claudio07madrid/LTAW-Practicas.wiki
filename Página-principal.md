@@ -1,7 +1,7 @@
 ![](https://github.com/claudio07madrid/LTAW-Practicas/blob/main/P0/wiki/Portadaltaweeditada.png?raw=true)
 
 * [Currículum Vitae](https://github.com/claudio07madrid/LTAW-Practicas/wiki/P%C3%A1gina-principal#curr%C3%ADculum-vitae)
-* [Especificaciones Técnicas](https://github.com/claudio07madrid/LTAW-Practicas/wiki#especificaciones-t%C3%A9cnicas)
+* [Especificaciones Técnicas](https://github.com/claudio07madrid/LTAW-Practicas/wiki/P%C3%A1gina-principal#especificaciones-t%C3%A9cnicas)
 * [Licencia](https://github.com/claudio07madrid/LTAW-Practicas/wiki#licencia)
 
 
