@@ -1,6 +1,6 @@
 [Página principal](https://github.com/claudio07madrid/LTAW-Practicas/wiki)
 
-## Documentación
+## PRÁCTICAS LTAW 2022/2023
 * [Práctica 1](https://github.com/claudio07madrid/LTAW-Practicas/tree/main/P1)  
 * [Práctica 2](https://github.com/claudio07madrid/LTAW-Practicas/tree/main/P2)  
 * [Práctica 3](https://github.com/claudio07madrid/LTAW-Practicas/tree/main/P3)  
