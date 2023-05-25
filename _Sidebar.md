@@ -1,4 +1,4 @@
-[Página principal](https://github.com/claudio07madrid/LTAW-Practicas/wiki/P%C3%A1gina-principal)
+[Página principal](https://github.com/claudio07madrid/LTAW-Practicas/wiki)
 
 ## DOCUMENTACION
 * [Práctica 1](https://github.com/claudio07madrid/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)  
