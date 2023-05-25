@@ -1,5 +1,3 @@
-[Página principal](https://github.com/claudio07madrid/LTAW-Practicas/wiki)
-
 ## DOCUMENTACION
 * [Práctica 1](https://github.com/claudio07madrid/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)  
 * [Práctica 2](https://github.com/claudio07madrid/LTAW-Practicas/wiki/Pr%C3%A1ctica-2)  
