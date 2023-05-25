@@ -23,6 +23,6 @@ Saldrá este mensaje: Servidor iniciado en http://localhost:9000
 4. Abrir cualquier navegador, y escribir: localhost:9000
 5. Estarás en la página principal, donde aparecen tres opciones a elegir: Familia Pokémon, Familia Star Wars y Familia Marvel. Para escoger una de ellas, puedes pulsar sobre el nombre de la familia o sobre su logo. Al pulsarlo, aparecerán los tres funkos de cada familia con su precio. Arriba a la izquierda aparece el icono de Home, para poder volver a la página principal. No se puede hacer nada, es una tienda básica, donde sólo aparecen los productos, no puedes comprarlos.
 
-## Mejores
+## Mejoras
 1. He implementado más de tres productos, en total hay 9. 
 
