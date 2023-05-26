@@ -18,4 +18,5 @@ Cada mensaje enviado por uno de los participantes es visible para el resto. El s
 * /list: Devuelve el número de usuarios conectados
 * /hello: El servidor devuelve un saludo
 * /date: Muestra la fecha
+
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpreta como un comando y lo procesa (pero no lo envia al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-envía a los participantes del chat.
