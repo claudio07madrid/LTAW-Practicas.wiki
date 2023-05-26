@@ -22,7 +22,7 @@ La tienda es de Funkos. El guión de la práctica exige que aparezcan mínimo tr
 Para poder navegar correctamente por la tienda, los pasos son los siguientes:
 1. Instalar node.js en tu ordenador.
 2. Descargar la carpeta P1 de este mismo repositorio para tener todos los archivos necesarios (las carpetas L5 y S6 no son necesarias).
-3. Abrir el terminal, y escribir: node tienda.js
+3. Abrir el terminal, escribir la ruta donde se encuentran los archivos que acabas de descargar, y escribir el comando: **node tienda.js**
 Saldrá este mensaje: Servidor iniciado en http://localhost:9000
 4. Abrir cualquier navegador (en esta práctica recomiendo Firefox), y escribir: localhost:9000
 5. Estarás en la página principal, donde aparecen tres opciones a elegir: Familia Pokémon, Familia Star Wars y Familia Marvel. Para escoger una de ellas, puedes pulsar sobre el nombre de la familia o sobre su logo. Al pulsarlo, aparecerán los tres funkos de cada familia con su precio. Arriba a la izquierda aparece el icono de Home, para poder volver a la página principal.
