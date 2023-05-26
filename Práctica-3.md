@@ -14,7 +14,7 @@ Para el intercambio de datos entre los clientes y el servidor he utilizado la bi
 
 Cada mensaje enviado por uno de los participantes es visible para el resto. El servidor se encarga de esta tarea. Además, el servidor responde a los siguientes comandos especiales. La respuesta sólo la ve el cliente que haya enviado el comando:
 
-/help: Muestra una lista con todos los comandos soportados
-/list: Devuelve el número de usuarios conectados
-/hello: El servidor devuelve un saludo
-/date: Muestra la fecha
+* /help: Muestra una lista con todos los comandos soportados
+* /list: Devuelve el número de usuarios conectados
+* /hello: El servidor devuelve un saludo
+* /date: Muestra la fecha
