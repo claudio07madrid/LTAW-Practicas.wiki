@@ -51,5 +51,5 @@ Para poder utilizar correctamente el chat, hay que seguir los siguientes pasos:
 2. El saludo con /hello es personalizado para cada cliente, es decir, en el saludo aparece el nickname del cliente.
 3. Cada vez que se desconecta un usuario, aparece un mensaje a los demás usuarios de que un cliente se ha desconectado.
 
-# Licencia
+##  Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
