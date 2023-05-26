@@ -37,7 +37,8 @@ Saldrá este mensaje: Servidor iniciado en http://localhost:9000
 
 ## Mejoras
 1. He implementado más de tres productos, en total hay 9.
-2. Añadido estilos css.
+2. El registro es con usuario y contraseña.
+3. Añadido estilos css.
 
 ##  Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
