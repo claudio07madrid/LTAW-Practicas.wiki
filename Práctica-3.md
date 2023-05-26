@@ -21,6 +21,12 @@ Cada mensaje enviado por uno de los participantes es visible para el resto. El s
 
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpreta como un comando y lo procesa (pero no lo envia al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-envía a los participantes del chat.
 
+### Cliente
+
+En la parte del cliente he obtenido los elementos de la interfaz, he declarado la variable user_msg_entry, que es el nombre del usuario que está en el chat, por defecto si no se introduce ningún nombre es 'Anonimo'.
+
+Después se crea el websocket, se recibe el mensaje y se muestra por pantalla. Al pulsa enter, se envía mensaje al servidor y el mensaje actual se borra para poder seguir escribiendo nuevos mensajes.
+
 ## Manual de usuario
 
 Para poder utilizar correctamente el chat, hay que seguir los siguientes pasos:
