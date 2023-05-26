@@ -1,7 +1,7 @@
 # Chat con Websockets
 
 ## Documentación técnica
-En esta práctica, he creado un chat sencillo por medio de Websockets. Para ello he implementado un servidor, un cliente, y la página donde se visualiza el chat con su estilo css.
+En esta práctica, he creado un chat sencillo por medio de Websockets. Para ello he implementado un servidor (fichero Chat-server.js), un cliente (fichero Chat-client.js), y la página donde se visualiza el chat (fichero Chat.html).
 ### Servidor
 Para poder crear el servidor, primero he importado las siguientes dependencias:
 - http
