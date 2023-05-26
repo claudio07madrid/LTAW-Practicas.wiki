@@ -51,6 +51,13 @@ Para poder chatear con mi aplicación de Electron  hay que seguir los siguientes
 - npm i express
 - npm i ip
 - npm i colors
+3. Una vez instalados todos los paquetes, introducir en el mismo terminal el siguiente comando: **npm start**
+4. Esperar unos instantes a que se inicialize la aplicación del chat. En la ventana de la aplicación, debe aparecer la información de Arquitectura, Plataforma, Directorio, Versión de Node, Versión de Chrome y Versión de Electron, la IP, el número de usuarios conectados al chat, el botón de Test y el display donde aparecerá la conversación.
+5. Abrir un navegador e introducir la dirección: localhost:9000. Aparecerá una página donde hay que pulsar el botón de "EMPIEZA A CHATEAR". 
+6. Al pulsar ese botón, aparecerá la página principal del chat. Podemos introducir un nombre de usuario en la caja que pone: "Introduce el nombre de usuario". Si no introducimos ningún nombre de usuario, los mensajes que envíe ese cliente aparecerán como "Anónimo". 
+7. Recomiendo abrir más de una pestaña y escribir la dirección "localhost:9000" y seguir el paso número 6, para así tener una conversación de chat con varios usuarios. Una vez que todos los clientes hayan escogido el nickname, pueden empezar a escribir sus mensajes. 
+8. Los mensajes que se escriban aparecerán en el display de la aplicación. Si pulsamos el botón de Test, el servidor mandará un mensaje de prueba a todos los clientes conectados en ese momento ("Hola a todos").
+9. Al igual que en la práctica 3, podemos seguir consultando los comandos de /help, /list, /hello y / date.
 
 
 
