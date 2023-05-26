@@ -57,11 +57,8 @@ Para poder chatear con mi aplicación de Electron  hay que seguir los siguientes
 6. Al pulsar ese botón, aparecerá la página principal del chat. Podemos introducir un nombre de usuario en la caja que pone: "Introduce el nombre de usuario". Si no introducimos ningún nombre de usuario, los mensajes que envíe ese cliente aparecerán como "Anónimo". 
 7. Recomiendo abrir más de una pestaña y escribir la dirección "localhost:9000" y seguir el paso número 6, para así tener una conversación de chat con varios usuarios. Una vez que todos los clientes hayan escogido el nickname, pueden empezar a escribir sus mensajes. 
 8. Los mensajes que se escriban aparecerán en el display de la aplicación. Si pulsamos el botón de Test, el servidor mandará un mensaje de prueba a todos los clientes conectados en ese momento ("Hola a todos").
-9. Al igual que en la práctica 3, podemos seguir consultando los comandos de /help, /list, /hello y / date.
-
-
-
-
+9. Al igual que en la práctica 3, podemos seguir consultando los comandos de /help, /list, /hello y / date. Introduciendo los distintos comandos, podrás ver el número de usuarios conectados (/list), un saludo personalizado (/hello) y consultar la fecha actual (/date).
+10. La práctica sigue teniendo las funcionalidades de avisar cada vez que un usuario nuevo se ha conectado y cada vez que un usuario nuevo se ha desconectado.
 
 
 ## Mejoras
