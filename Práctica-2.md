@@ -1,4 +1,4 @@
-# TIENDA MEJORADA
+# Tienda mejorada
 
 ## Documentación técnica
 
