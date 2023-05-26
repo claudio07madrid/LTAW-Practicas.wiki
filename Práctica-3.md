@@ -20,3 +20,27 @@ Cada mensaje enviado por uno de los participantes es visible para el resto. El s
 * /date: Muestra la fecha
 
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpreta como un comando y lo procesa (pero no lo envia al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-envía a los participantes del chat.
+
+## Manual de usuario
+
+Para poder utilizar correctamente el chat, hay que seguir los siguientes pasos:
+
+1. Descargar mi repositorio de la práctica 3 (la carpeta S9 no es necesaria).
+2. Introducir los siguientes comandos en el terminal, para así descargar los módulos necesarios:
+* npm i websocket
+* npm i express
+* npm i socket.io
+* npm i colors
+3. En el mismo terminal, ejecutar el servidor con el siguiente comando: node chat-server.js
+4. Abrir un navegador. Yo he hecho las pruebas tanto en Chrome como en Firefox, y en las dos funciona correctamente. Introducir en el cuadro de búsqueda del navegador la siguiente dirección: localhost:9000
+5. Se abrirá una página donde tienes que pulsar en el botón de empezar a chatear.
+6. Te llevará a la página del chat, donde tienes que introducir un nombre de usuario. Si no introduces ninguno, mandarás mensajes como "Anonimo".
+7. Te recomiendo que abras mas de una pestaña con la misma dirección "localhost:9000" para que puedas simular un chat entre más personas. 
+8. Escribe los mensajes en la caja donde pone "Escribe aquí los mensajes", y ya se estarán viendo en los demás usuarios y en el terminal.
+9. Si quieres desconectar a un usuario, basta con cerrar la pestaña del navegador de dicho usuario. Aparecerá un mensaje en los demás clientes conectados de aviso: "UN CLIENTE SE HA DESCONECTADO". También se notifica cada vez que un nuevo cliente se conecta al chat.
+10. Puedes consultar los comandos especiales que tiene el chat con /help. Introduciendo los distintos comandos, podrás ver el número de usuarios conectados (/list), un saludo personalizado (/hello) y consultar la fecha actual (/date). 
+
+## Mejoras
+1. Los usuarios pueden tener nicknames.
+2. El saludo con /hello es personalizado para cada cliente, es decir, en el saludo aparece el nickname del cliente.
+3. Cada vez que se desconecta un usuario, aparece un mensaje a los demás usuarios de que un cliente se ha desconectado.
