@@ -32,7 +32,7 @@ Después se crea el websocket, se recibe el mensaje y se muestra por pantalla. A
 Para poder utilizar correctamente el chat, hay que seguir los siguientes pasos:
 
 1. Descargar mi repositorio de la práctica 3 (la carpeta S9 no es necesaria).
-2. Introducir los siguientes comandos en el terminal, para así descargar los módulos necesarios:
+2. Introducir los siguientes comandos en el terminal, en la ruta de los archivos que acabas de descargar, para así descargar los módulos necesarios:
 * npm i websocket
 * npm i express
 * npm i socket.io
