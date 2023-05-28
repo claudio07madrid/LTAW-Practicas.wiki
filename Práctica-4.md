@@ -65,6 +65,8 @@ Para poder chatear con mi aplicación de Electron  hay que seguir los siguientes
 1. La aplicación muestra más información del sistema: Arquitectura, plataforma y el directorio de la aplicación.
 2. Añadido estilo css.
 
+## Autor
+[Claudiu Ionut Nica](https://github.com/claudio07madrid)
 
 ## Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
