@@ -27,5 +27,8 @@ Saldrá este mensaje: Servidor iniciado en http://localhost:9000
 1. He implementado más de tres productos, en total hay 9. 
 2. Añadido estilos css.
 
+## Autor
+[Claudiu Ionut Nica](https://github.com/claudio07madrid)
+
 ##  Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
